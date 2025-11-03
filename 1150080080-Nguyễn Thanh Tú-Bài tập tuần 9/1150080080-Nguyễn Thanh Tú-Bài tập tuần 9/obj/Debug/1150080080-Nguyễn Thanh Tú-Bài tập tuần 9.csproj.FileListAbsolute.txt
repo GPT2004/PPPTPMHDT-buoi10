@@ -1,0 +1,34 @@
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.exe.config
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.exe
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.pdb
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\Npgsql.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Buffers.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Memory.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Numerics.Vectors.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Text.Encodings.Web.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Text.Json.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.ValueTuple.dll
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\Npgsql.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Buffers.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Memory.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Numerics.Vectors.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Text.Encodings.Web.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Text.Json.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\bin\Debug\System.ValueTuple.xml
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.csproj.AssemblyReference.cache
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\_1150080080_Nguyễn_Thanh_Tú_Bài_tập_tuần_9.Properties.Resources.resources
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.csproj.GenerateResource.cache
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.csproj.CoreCompileInputs.cache
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\11500800.C0633539.Up2Date
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.exe
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9.pdb
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\_1150080080_Nguyễn_Thanh_Tú_Bài_tập_tuần_9.Thuchanh1.resources
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\_1150080080_Nguyễn_Thanh_Tú_Bài_tập_tuần_9.Thuchanh2.resources
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\_1150080080_Nguyễn_Thanh_Tú_Bài_tập_tuần_9.Thuchanh3.resources
+D:\ki1nam4\PPPTPMHDT\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\1150080080-Nguyễn Thanh Tú-Bài tập tuần 9\obj\Debug\_1150080080_Nguyễn_Thanh_Tú_Bài_tập_tuần_9.Thuchanh4.resources
